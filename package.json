@@ -1,0 +1,13 @@
+{
+  "name": "electrician_mern",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev:backend": "cd backend && npx nodemon server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
